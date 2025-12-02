@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maze Quest</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="ui-layer">
+            <div id="score-board">Credits: <span id="coin-count">0</span>/3</div>
+        </div>
+        <canvas id="game-canvas"></canvas>
+        
+        <div id="message-modal" class="hidden">
+            <div class="modal-content">
+                <h2 id="modal-title">Title</h2>
+                <p id="modal-message">Message</p>
+                <button id="modal-close-btn">Continue</button>
+            </div>
+        </div>
+
+        <div id="start-screen">
+            <h1>Maze Quest</h1>
+            <p>Collect 3 Credits to Escape!</p>
+            <p>Touch & Drag or Use WASD </p>
+            <button id="start-btn">Start Game</button>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
